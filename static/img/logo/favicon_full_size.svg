@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <!-- Dark background -->
+  <rect width="32" height="32" rx="7" fill="#242526"/>
+  <!-- Shirorekha — the green horizontal rule -->
+  <line x1="7" y1="12" x2="25" y2="12" stroke="#6BC96C" stroke-width="2" stroke-linecap="round"/>
+  <!-- Lightweight lowercase "a" -->
+  <text
+    x="16" y="25.5"
+    font-family="-apple-system, 'Helvetica Neue', Arial, sans-serif"
+    font-size="14"
+    font-weight="300"
+    fill="#DCDCDC"
+    text-anchor="middle"
+    dominant-baseline="auto"
+  >a</text>
+</svg>
+

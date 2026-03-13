@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="70">
+  <!-- Green line -->
+  <rect x="0" y="0" width="240" height="1.5" fill="#6BC96C" rx="1" />
+
+  <!-- Text -->
+  <text x="0" y="50"
+        font-family="Space Grotesk, sans-serif"
+        font-size="40"
+        font-weight="300"
+        fill="#E8E8E8"
+        letter-spacing="0.18em">
+    akshar
+  </text>
+</svg>
+
