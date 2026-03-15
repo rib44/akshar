@@ -1,3 +1,15 @@
+aryan:
+  name: Aryan
+  title: Software Engineer
+  url: https://linkedin.com/in/aryan
+  image_url: https://github.com/aryan.png
+  page: true
+  permalink: /all-aryankr-articles
+  socials:
+    x: https://x.com/misTiyQuer
+    linkedin: https://linkedin.com/in/aryankr
+    github: https://github.com/rib44
+
 yangshun:
   name: Yangshun Tay
   title: Ex-Meta Staff Engineer, Co-founder GreatFrontEnd
